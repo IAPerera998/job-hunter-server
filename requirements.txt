@@ -1,0 +1,5 @@
+flask
+python-jobspy
+gunicorn
+flask-cors
+pandas
